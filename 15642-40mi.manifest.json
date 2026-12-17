@@ -1,0 +1,97 @@
+{
+  "version": "2026-12-16",
+  "builtAt": "2026-12-16T01:52:57.854Z",
+  "zipCode": "15642",
+  "center": {
+    "lat": 40.3191,
+    "lon": -79.7205
+  },
+  "radiusMiles": 40,
+  "bbox": [
+    -80.5,
+    39.72,
+    -78.94,
+    40.92
+  ],
+  "files": {
+    "pmtiles": {
+      "filename": "15642-40mi.pmtiles",
+      "totalBytes": 43187707,
+      "compressedBytes": 43187707,
+      "sha256": "627ec81d49796929121db81cec416bd98232f7a73f958c0f922f79d517c59627",
+      "gzipped": false,
+      "chunks": [
+        {
+          "path": "15642-40mi.pmtiles.part00",
+          "bytes": 18874368,
+          "sha256": "bf30263a875769f8db2d6c9ef12d73d1a6739d75aa82d8c6d7a3c81d1ea4f4ed"
+        },
+        {
+          "path": "15642-40mi.pmtiles.part01",
+          "bytes": 18874368,
+          "sha256": "9df37a8529f5b10e3400eadf7ebc935c50dc4799cb0330fa149c46df70e33746"
+        },
+        {
+          "path": "15642-40mi.pmtiles.part02",
+          "bytes": 5438971,
+          "sha256": "098d3862efdea991dc443ec7e64d84f8a0b1f23eed5f044c2383773d99e26ed2"
+        }
+      ]
+    },
+    "graph": {
+      "filename": "15642-40mi.graph.bin",
+      "totalBytes": 42029632,
+      "compressedBytes": 21012868,
+      "sha256": "ca41e67124a413e8ad046dde50019fc5850eea8032b7fda0be39253fe8877248",
+      "gzipped": true,
+      "chunks": [
+        {
+          "path": "15642-40mi.graph.bin.gz.part00",
+          "bytes": 18874368,
+          "sha256": "d0918a7b3abae8af042644cdb5b0460b9f606ba5cd46dcc0d4076353ecc4fe85"
+        },
+        {
+          "path": "15642-40mi.graph.bin.gz.part01",
+          "bytes": 2138500,
+          "sha256": "4526fab4045cb0c3c414354f9188467fc7e1db455cf4236062a1bd854e6c4862"
+        }
+      ]
+    },
+    "search": {
+      "filename": "15642-40mi.search.json",
+      "totalBytes": 4389472,
+      "compressedBytes": 734340,
+      "sha256": "fd25f7f4dc23c84d62f25c59da2c9ba538d8643c811c5e66c487a7c91401dc60",
+      "gzipped": true,
+      "chunks": [
+        {
+          "path": "15642-40mi.search.json.gz",
+          "bytes": 734340,
+          "sha256": "fd25f7f4dc23c84d62f25c59da2c9ba538d8643c811c5e66c487a7c91401dc60"
+        }
+      ]
+    }
+  },
+  "assets": [
+    "assets/sprites/v4/light.json",
+    "assets/sprites/v4/light.png",
+    "assets/sprites/v4/light@2x.json",
+    "assets/sprites/v4/light@2x.png",
+    "assets/sprites/v4/dark.json",
+    "assets/sprites/v4/dark.png",
+    "assets/sprites/v4/dark@2x.json",
+    "assets/sprites/v4/dark@2x.png",
+    "assets/fonts/Noto Sans Regular/0-255.pbf",
+    "assets/fonts/Noto Sans Regular/256-511.pbf",
+    "assets/fonts/Noto Sans Regular/512-767.pbf",
+    "assets/fonts/Noto Sans Regular/8192-8447.pbf",
+    "assets/fonts/Noto Sans Medium/0-255.pbf",
+    "assets/fonts/Noto Sans Medium/256-511.pbf",
+    "assets/fonts/Noto Sans Medium/512-767.pbf",
+    "assets/fonts/Noto Sans Medium/8192-8447.pbf",
+    "assets/fonts/Noto Sans Italic/0-255.pbf",
+    "assets/fonts/Noto Sans Italic/256-511.pbf",
+    "assets/fonts/Noto Sans Italic/512-767.pbf",
+    "assets/fonts/Noto Sans Italic/8192-8447.pbf"
+  ]
+}
